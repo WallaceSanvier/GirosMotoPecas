@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Disallow: /about/
+Disallow: /address/
+Disallow: /products/
+
+
+
+
+Sitemap: https://www.universolocacoesdebombas.com.br/sitemap.xml
