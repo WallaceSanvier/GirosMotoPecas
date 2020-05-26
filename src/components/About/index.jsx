@@ -6,9 +6,9 @@ import { Container, Sobre } from "./styled"
 import * as Styled from "../Icons/styled"
 
 const About = () => {
-  const { universo } = useStaticQuery(graphql`
+  const { logo } = useStaticQuery(graphql`
     query {
-      universo: file(relativePath: { eq: "logo.png" }) {
+      logo: file(relativePath: { eq: "logo.jpeg" }) {
         childImageSharp {
           fluid(maxWidth: 1150, maxHeight: 250) {
             ...GatsbyImageSharpFluid_tracedSVG
@@ -26,7 +26,7 @@ const About = () => {
             <header className="masthead">
               <Img
                 className="img"
-                fluid={universo.childImageSharp.fluid}
+                fluid={logo.childImageSharp.fluid}
                 alt="Universo Locações de Bombas"
                 autofocus
               />
