@@ -27,7 +27,7 @@ export const Container = styled.div`
   .content-box,
   h1,
   h2 {
-    font-size: 100%;
+    font-size: 95%;
   }
 
   @media screen and (min-width: 1000px) {

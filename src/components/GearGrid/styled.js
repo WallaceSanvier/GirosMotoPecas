@@ -1,6 +1,7 @@
 import styled from "styled-components"
 
 export const Container = styled.div`
+  margin-top: 1%;
   position: relative;
 
   .grid-container {
@@ -18,17 +19,11 @@ export const Container = styled.div`
     border-width: medium;
     border-style: solid;
     border-color: lightgrey;
-    border-radius: 4px;
+    border-radius: 5px;
     position: relative;
   }
-  button {
-    background: #00bfff;
-    color: white;
-  }
-  button:hover {
-    background: blue;
-  }
-  h4,
+
+  h2,
   p {
     text-align: center;
     font-size: 80%;

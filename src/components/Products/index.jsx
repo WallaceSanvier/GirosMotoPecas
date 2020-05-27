@@ -10,7 +10,7 @@ export default function Products() {
     query {
       gear01: file(relativePath: { eq: "gear01.jpg" }) {
         childImageSharp {
-          fluid(maxWidth: 1500, maxHeight: 1500) {
+          fluid(maxWidth: 1000, maxHeight: 1039) {
             ...GatsbyImageSharpFluid_tracedSVG
           }
         }
@@ -24,7 +24,7 @@ export default function Products() {
       }
       service01: file(relativePath: { eq: "service01.jpg" }) {
         childImageSharp {
-          fluid(maxWidth: 1500, maxHeight: 1500) {
+          fluid(maxWidth: 1500, maxHeight: 1560) {
             ...GatsbyImageSharpFluid_tracedSVG
           }
         }
@@ -42,10 +42,15 @@ export default function Products() {
               alt="Kit Relação"
             />
             <div class="container">
-              <h4>Peças em Geral!</h4>
-              <p>Trabalhamos com várias marcas!</p>
+              <h2>Peças em Geral!</h2>
+              <p>
+                -Kit Relação
+                <br />
+                -Pneus
+                <br />E muito mais!
+              </p>
             </div>
-            <Link to="/bombs">
+            <Link to="/gears">
               <button>Ver Peças</button>
             </Link>
           </div>
@@ -56,10 +61,15 @@ export default function Products() {
               alt="Bomba Submersivel"
             />
             <div class="container">
-              <h4>Acessórios em Geral!</h4>
-              <p>Capacetes,Bauletos e muito mais!</p>
+              <h2>Acessórios em Geral!</h2>
+              <p>
+                -Bauletos
+                <br />
+                -Capacetes
+                <br />E muito mais!
+              </p>
             </div>
-            <Link to="/motobombs">
+            <Link to="/acessories">
               <button>Ver Acessórios</button>
             </Link>
           </div>
@@ -70,11 +80,16 @@ export default function Products() {
               alt="Troca de Oleo"
             />
             <div class="container">
-              <h4>Serviços</h4>
-              <p>Vários modelos disponíveis!</p>
+              <h2>Serviços</h2>
+              <p>
+                -Injeção Eletrônica
+                <br />
+                -Revisão Geral
+                <br />E muito mais!
+              </p>
             </div>
-            <Link to="/tools">
-              <button>Ver Produtos</button>
+            <Link to="/services">
+              <button>Ver Serviços</button>
             </Link>
           </div>
         </div>

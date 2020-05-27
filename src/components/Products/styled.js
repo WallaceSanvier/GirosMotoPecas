@@ -23,7 +23,7 @@ export const Container = styled.div`
     position: relative;
   }
 
-  h4,
+  h2,
   p {
     text-align: center;
     font-size: 80%;

@@ -2,11 +2,11 @@ require("dotenv/config")
 
 module.exports = {
   siteMetadata: {
-    title: `Universo Locações de Bombas e Ferramentas`,
-    description: `Locaçao, Conserto e Vendas de Bombas Submersas e Ferramentas.Alugar ou Consertar bombas em Goiânia`,
+    title: `Giros Moto Peças`,
+    description: `Oficina Mecânica e Loja de Peças e Acessórios para Motos.Fazer Revisão Geral,Consertar ou manuntenção na moto.`,
     author: `wallacesanvier`,
-    copyright: `© Copyright - Todos os Direitos Reservados`,
-    siteUrl: "https://www.universolocacoesdebombas.com.br",
+    copyright: `©2020 Copyright - Todos os Direitos Reservados`,
+    siteUrl: "https://www.girosmotopecas.com.br",
     socialMedia: {
       facebook: "/",
       instagram: "/",
@@ -62,11 +62,11 @@ module.exports = {
     {
       resolve: `gatsby-plugin-manifest`,
       options: {
-        name: `Universo Locações`,
-        short_name: `UniversoLocações`,
+        name: `Giros Moto Peças`,
+        short_name: `GirosMoto`,
         start_url: `/`,
-        background_color: `#f4f4f4`,
-        theme_color: `#f4f4f4`,
+        background_color: `#0b0b61`,
+        theme_color: `#0b0b61`,
         display: `minimal-ui`,
         icon: `src/images/logo.jpeg`,
         // This path is relative to the root of the site.

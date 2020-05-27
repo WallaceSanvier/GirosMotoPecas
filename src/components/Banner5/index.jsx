@@ -6,11 +6,11 @@ import { useStaticQuery, graphql } from "gatsby"
 import { Container } from "./styled"
 
 export default function Banner5(props) {
-  const { bannerimage05 } = useStaticQuery(graphql`
+  const { bannerimage02 } = useStaticQuery(graphql`
     query {
-      bannerimage05: file(relativePath: { eq: "bannerimage05.jpg" }) {
+      bannerimage02: file(relativePath: { eq: "bannerimage02.jpg" }) {
         childImageSharp {
-          fluid(maxWidth: 2000, maxHeight: 1000) {
+          fluid(maxWidth: 2200, maxHeight: 1300) {
             ...GatsbyImageSharpFluid_tracedSVG
           }
         }
@@ -22,13 +22,13 @@ export default function Banner5(props) {
       <Container>
         <BackgroundImage
           className="masthead"
-          fluid={bannerimage05.childImageSharp.fluid}
+          fluid={bannerimage02.childImageSharp.fluid}
           fadeIn
         >
           <div className="black-overlay">
             <div className="content-box">
-              <h1>Universo</h1>
-              <h2>Locações de Bombas e Ferramentas</h2>
+              <h1>Giros Moto Peças</h1>
+              <h2>Oficina Mecânica e Loja de Peças e Acessórios para Motos.</h2>
             </div>
           </div>
         </BackgroundImage>

@@ -2,10 +2,11 @@ User-agent: *
 Allow: /
 
 Disallow: /about/
-Disallow: /address/
-Disallow: /products/
+Disallow: /services/
+Disallow: /gears/
+Disallow: /acessories/
 
 
 
 
-Sitemap: https://www.universolocacoesdebombas.com.br/sitemap.xml
+Sitemap: https://www.girosmotopecas.com.br/sitemap.xml

@@ -9,6 +9,7 @@ export const Container = styled.div`
     grid-template-columns: 1fr 1fr 1fr;
     grid-gap: 10px;
     max-width: 92%;
+
     margin: auto;
     position: relative;
   }
@@ -23,7 +24,7 @@ export const Container = styled.div`
     max-width: 87%;
   }
 
-  h4,
+  h2,
   p {
     text-align: center;
     font-size: 80%;

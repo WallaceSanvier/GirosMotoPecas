@@ -12,7 +12,7 @@ function ServiceGrid() {
     pecas,
     acessorios,
     zap2,
-    sairdoprego,
+    services,
     qrcode,
   } = useStaticQuery(graphql`
     query {
@@ -25,7 +25,7 @@ function ServiceGrid() {
       }
       pecas: file(relativePath: { eq: "pecas.png" }) {
         childImageSharp {
-          fluid(maxWidth: 2000, maxHeight: 2200) {
+          fluid(maxWidth: 2000, maxHeight: 2250) {
             ...GatsbyImageSharpFluid_tracedSVG
           }
         }
@@ -44,9 +44,9 @@ function ServiceGrid() {
           }
         }
       }
-      sairdoprego: file(relativePath: { eq: "sairdoprego.png" }) {
+      services: file(relativePath: { eq: "services.png" }) {
         childImageSharp {
-          fluid(maxWidth: 1982, maxHeight: 2050) {
+          fluid(maxWidth: 1000, maxHeight: 1020) {
             ...GatsbyImageSharpFluid_tracedSVG
           }
         }
@@ -83,7 +83,7 @@ function ServiceGrid() {
                 fluid={orcamento.childImageSharp.fluid}
                 alt="Icone de orcamento"
               />
-              <h4>Fazer Orçamento</h4>
+              <h2>Fazer Orçamento</h2>
             </OutboundLink>
           </div>
 
@@ -105,7 +105,7 @@ function ServiceGrid() {
                 fluid={pecas.childImageSharp.fluid}
                 alt="Icone de pecas"
               />
-              <h4>Peças</h4>
+              <h2>Peças para motos</h2>
             </OutboundLink>
           </div>
           <div className="card">
@@ -126,7 +126,7 @@ function ServiceGrid() {
                 fluid={acessorios.childImageSharp.fluid}
                 alt="Locaçao"
               />
-              <h4>Acessórios</h4>
+              <h2>Acessórios em geral</h2>
             </OutboundLink>
           </div>
 
@@ -148,7 +148,7 @@ function ServiceGrid() {
                 fluid={zap2.childImageSharp.fluid}
                 alt="Whatsapp"
               />
-              <h4>Fale Conosco</h4>
+              <h2>Fale Conosco</h2>
             </OutboundLink>
           </div>
 
@@ -156,10 +156,10 @@ function ServiceGrid() {
             <div className="card">
               <Img
                 className="img"
-                fluid={sairdoprego.childImageSharp.fluid}
-                alt="chama azul"
+                fluid={services.childImageSharp.fluid}
+                alt="Serviços icone"
               />
-              <h4>Sair do Prego</h4>
+              <h2>Nossos Serviços</h2>
             </div>
           </Link>
           <div className="card">
@@ -168,7 +168,7 @@ function ServiceGrid() {
               fluid={qrcode.childImageSharp.fluid}
               alt="Qr code"
             />
-            <h4>Entrar no App</h4>
+            <h2>Entrar no App</h2>
           </div>
         </div>
       </div>

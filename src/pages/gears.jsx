@@ -2,23 +2,23 @@ import React from "react"
 import Layout from "../components/Layout"
 import SEO from "../components/seo"
 import Banner5 from "../components/Banner5"
-import SubBombs from "../components/SubBombs"
+import GearGrid from "../components/GearGrid"
 import Divisor from "../components/Divisor"
-import Products2 from "../components/Products2"
+import ServicePage from "../components/ServicePage"
 import Address from "../components/Address"
 
-export default function bombs() {
+export default function gears() {
   return (
     <Layout>
       <SEO
-        title="Locaçao de Bombas Submersas em Goiânia"
+        title="Comprar ou Consertar, peças de Moto em Goiânia"
         lang="en"
-        description="Locaçao,Conserto e Vendas de Bombas Submersas e Ferramentas.Alugar ou Consertar Bombas Submersas em Goiânia"
+        description="Oficina Mecânica e Loja de Peças e Acessórios para Motos.Fazer Revisão Geral,Consertar ou manuntenção na moto."
       />
       <Banner5 autofocus />
-      <SubBombs />
+      <GearGrid />
       <Divisor />
-      <Products2 />
+      <ServicePage />
       <Address />
     </Layout>
   )

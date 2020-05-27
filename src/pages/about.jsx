@@ -10,7 +10,7 @@ export default function about() {
       <SEO
         title="Sobre nós"
         lang="en"
-        description="Locaçao e Conserto de Bombas Submersas e Ferramentas.Alugar ou Consertar Bombas Submersas em Goiânia"
+        description="Oficina Mecânica e Loja de Peças e Acessórios para Motos.Fazer Revisão Geral,Consertar ou manuntenção na moto."
       />
       <About />
       <Address />

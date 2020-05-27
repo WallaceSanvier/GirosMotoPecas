@@ -12,9 +12,9 @@ const IndexPage = () => {
   return (
     <Layout>
       <SEO
-        title="Locaçao de Bombas e Ferramentas em Goiânia"
+        title="Comprar ou Consertar, peças de Moto em Goiânia"
         lang="en"
-        description="Locaçao, Conserto e Vendas de Bombas Submersas e Ferramentas.Alugar ou Consertar bombas em Goiânia"
+        description="Oficina Mecânica e Loja de Peças e Acessórios para Motos.Fazer Revisão Geral,Consertar ou manuntenção na moto."
       />
 
       <Banner />

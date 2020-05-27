@@ -49,9 +49,9 @@ class Navbar extends Component {
                     </Link>
                   </li>
                   <li>
-                    <Link to="/products">
+                    <Link to="/services">
                       <Styled.LibraryBooksWrapper style={{ color: "white" }} />
-                      Produtos
+                      Serviços
                     </Link>
                   </li>
                   <li>
