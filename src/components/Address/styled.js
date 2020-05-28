@@ -5,7 +5,7 @@ export const Container = styled.div`
   position: relative;
 
   .grid-container {
-    padding-top: 105px;
+    padding-top: 87px;
     max-width: 80vh;
     max-height: 50vh;
     text-align: center;

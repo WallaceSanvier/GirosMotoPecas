@@ -54,7 +54,7 @@ function ServiceGrid() {
 
       qrcode: file(relativePath: { eq: "qrcode.png" }) {
         childImageSharp {
-          fluid(maxWidth: 2000, maxHeight: 2320) {
+          fluid(maxWidth: 2000, maxHeight: 2000) {
             ...GatsbyImageSharpFluid_tracedSVG
           }
         }
@@ -74,7 +74,7 @@ function ServiceGrid() {
                   label: "Botao do Locar Produto",
                 })
               }}
-              href="https://wa.me/5562991435526?text=Saudações!%20Solicito%20o%20seu%20atendimento."
+              href="https://wa.me/5562991114128?text=Saudações!%20Solicito%20o%20seu%20atendimento."
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -96,7 +96,7 @@ function ServiceGrid() {
                   label: "Botao de Solicitar Conserto",
                 })
               }}
-              href="https://wa.me/5562999527090?text=Saudações!%20Solicito%20o%20seu%20atendimento."
+              href="https://wa.me/5562991114128?text=Saudações!%20Solicito%20o%20seu%20atendimento."
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -117,7 +117,7 @@ function ServiceGrid() {
                   label: "Botao do Locar Produto",
                 })
               }}
-              href="https://wa.me/5562991435526?text=Saudações!%20Solicito%20o%20seu%20atendimento."
+              href="https://wa.me/5562991114128?text=Saudações!%20Solicito%20o%20seu%20atendimento."
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -139,7 +139,7 @@ function ServiceGrid() {
                   label: "Botao de Fale Conosco",
                 })
               }}
-              href="https://wa.me/5562991435526?text=Saudações!%20Solicito%20o%20seu%20atendimento."
+              href="https://wa.me/5562991114128?text=Saudações!%20Solicito%20o%20seu%20atendimento."
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -152,7 +152,7 @@ function ServiceGrid() {
             </OutboundLink>
           </div>
 
-          <Link to="/products">
+          <Link to="/services">
             <div className="card">
               <Img
                 className="img"

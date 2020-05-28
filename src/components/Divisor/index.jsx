@@ -7,7 +7,7 @@ export default function Divisor() {
     <>
       <Container>
         <div className="text-divisor">
-          <h2>Veja também </h2>
+          <h2>Trabalhamos com</h2>
         </div>
       </Container>
     </>

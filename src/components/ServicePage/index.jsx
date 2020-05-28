@@ -18,6 +18,7 @@ export default function ServicePage() {
     desempenoderoda,
     eletrica,
     lavajato,
+    motonoprego,
   } = useStaticQuery(graphql`
     query {
       revisaogeral02: file(relativePath: { eq: "revisaogeral02.jpg" }) {
@@ -58,6 +59,13 @@ export default function ServicePage() {
       lavajato: file(relativePath: { eq: "lavajato.jpg" }) {
         childImageSharp {
           fluid(maxWidth: 1300, maxHeight: 1000) {
+            ...GatsbyImageSharpFluid_tracedSVG
+          }
+        }
+      }
+      motonoprego: file(relativePath: { eq: "motonoprego.jpg" }) {
+        childImageSharp {
+          fluid(maxWidth: 1000, maxHeight: 600) {
             ...GatsbyImageSharpFluid_tracedSVG
           }
         }
@@ -126,6 +134,16 @@ export default function ServicePage() {
             />
             <div class="container">
               <h2>Lava Jato</h2>
+            </div>
+          </div>
+          <div className="card">
+            <Img
+              className="products-image"
+              fluid={motonoprego.childImageSharp.fluid}
+              alt="Moto deu prego"
+            />
+            <div class="container">
+              <h2>Socorremos!</h2>
             </div>
           </div>
         </div>

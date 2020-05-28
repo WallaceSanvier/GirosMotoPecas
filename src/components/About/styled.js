@@ -1,93 +1,48 @@
 import styled from "styled-components"
 
 export const Container = styled.div`
-  max-width: 640px;
-  max-width: 100%;
-  margin: 0 auto;
-  padding-top: 60px;
+  display: flex;
+  max-width: 65%;
 
-  .about-container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    max-width: 1200px;
-    margin: auto;
-    overflow-x: hidden;
-  }
-`
-
-export const Sobre = styled.div`
-  body {
-    /* Typography Declarations */
-    color: #222222;
-    font-size: 1em;
-    font-family: "Open Sans", "Helvetica Neue", sans-serif;
-    display: flex;
-  }
-
-  h1 {
-    width: 100%;
-    color: black;
-    background: orange;
-  }
-  h2 {
-    color: #69786c;
-  }
-
-  h3 {
-    color: white;
-  }
-
-  .masthead-heading,
-  .masthead-intro {
-    color: black;
+  .flex-container {
     text-align: center;
-    background: orange;
+
+    margin: 0 auto;
   }
 
-  .masthead-intro {
-    margin-bottom: 0.1em;
+  h2 {
+    font-size: 25px;
   }
 
-  .card-section,
-  .Education-section,
-  .Testimonials-section,
-  .Contact-section {
-    max-width: 38em;
-    margin-left: auto;
-    margin-right: auto;
-    padding: 1em;
-    font-size: 30px;
+  p {
+    font-size: 15px;
   }
 
-  .card-section {
-    padding-top: 200px;
+  .card {
+    margin: 5%;
+    border-radius: 5px;
+    justify-content: center;
   }
 
-  .social {
-    padding: 0;
-    list-style: none;
-  }
+  @media screen and (min-width: 950px) {
+    max-width: 800px;
+    margin: auto;
+    .flex-container {
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+    }
 
-  .social > li {
-    display: inline-block;
-    margin-left: 5px;
-    margin-right: 20px;
-  }
+    .card {
+      border: none;
+    }
 
-  .About Me > p,
-  .Education > p,
-  .Testimonials > p,
-  .Contact > p {
-    letter-spacing: 0.05em;
-  }
+    h2 {
+      font-size: 40px;
+    }
 
-  .masthead,
-  .img {
-    object-fit: cover;
+    p {
+      font-size: 25px;
+    }
   }
-  /**
- * Responsive Design
- */
 `

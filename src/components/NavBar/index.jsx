@@ -69,7 +69,7 @@ class Navbar extends Component {
                           label: "Botao do Whatsapp",
                         })
                       }}
-                      href="https://wa.me/5562991435526?text=Saudações!%20Solicito%20o%20seu%20atendimento."
+                      href="https://wa.me/5562991114128?text=Saudações!%20Solicito%20o%20seu%20atendimento."
                       target="_blank"
                       rel="noopener noreferrer"
                     >

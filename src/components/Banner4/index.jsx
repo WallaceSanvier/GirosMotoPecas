@@ -27,8 +27,8 @@ export default function Banner4(props) {
         >
           <div className="black-overlay">
             <div className="content-box">
-              <h1>Universo</h1>
-              <h2>Locações de Bombas e Ferramentas</h2>
+              <h1>Giros Moto Peças</h1>
+              <h2>Oficina Mecânica e Loja de Peças e Acessórios para Motos.</h2>
             </div>
           </div>
         </BackgroundImage>

@@ -6,7 +6,7 @@ export const Container = styled.div`
     height: 35vh;
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
+    background-repeat: no-repeat !important;
   }
 
   .black-overlay {
@@ -25,20 +25,26 @@ export const Container = styled.div`
   }
 
   .content-box,
-  h1,
+  h1 {
+    font-size: 13px;
+  }
+
   h2 {
-    font-size: 100%;
+    font-size: 85%;
   }
 
   @media screen and (min-width: 1000px) {
     .masthead {
       width: 100%;
-      height: 60vh;
+      height: 70vh;
     }
 
-    h1,
+    h1 {
+      font-size: 50px;
+    }
+
     h2 {
-      font-size: 40px;
+      font-size: 25px;
     }
   }
 `
