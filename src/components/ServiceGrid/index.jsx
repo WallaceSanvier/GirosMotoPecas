@@ -88,48 +88,27 @@ function ServiceGrid() {
           </div>
 
           <div className="card">
-            <OutboundLink
-              onClick={e => {
-                trackCustomEvent({
-                  category: "Custom Button",
-                  action: "Click",
-                  label: "Botao de Solicitar Conserto",
-                })
-              }}
-              href="https://wa.me/5562991114128?text=Saudações!%20Solicito%20o%20seu%20atendimento."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <Link to="gears">
+              {" "}
               <Img
                 className="img"
                 fluid={pecas.childImageSharp.fluid}
                 alt="Icone de pecas"
               />
               <h2>Peças para motos</h2>
-            </OutboundLink>
+            </Link>
           </div>
           <div className="card">
-            <OutboundLink
-              onClick={e => {
-                trackCustomEvent({
-                  category: "Custom Button",
-                  action: "Click",
-                  label: "Botao do Locar Produto",
-                })
-              }}
-              href="https://wa.me/5562991114128?text=Saudações!%20Solicito%20o%20seu%20atendimento."
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <Link to="acessories">
+              {" "}
               <Img
                 className="img"
                 fluid={acessorios.childImageSharp.fluid}
-                alt="Locaçao"
+                alt="Icone de pecas"
               />
               <h2>Acessórios em geral</h2>
-            </OutboundLink>
+            </Link>
           </div>
-
           <div className="card">
             <OutboundLink
               onClick={e => {
