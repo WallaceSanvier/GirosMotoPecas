@@ -11,9 +11,9 @@ export default function gears() {
   return (
     <Layout>
       <SEO
-        title="Locaçao de Bombas Submersas em Goiânia"
+        title="Comprar ou Consertar, peças de Moto em Goiânia"
         lang="en"
-        description="Locaçao,Conserto e Vendas de Bombas Submersas e Ferramentas.Alugar ou Consertar Bombas Submersas em Goiânia"
+        description="Oficina Mecânica e Loja de Peças e Acessórios para Motos.Fazer Revisão Geral,Consertar ou manuntenção na moto."
       />
       <Banner3 autofocus />
       <AcessoriesGrid />

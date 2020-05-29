@@ -14,7 +14,7 @@ const IndexPage = () => {
       <SEO
         title="Comprar ou Consertar, peças de Moto em Goiânia"
         lang="en"
-        description="Oficina Mecânica e Loja de Peças e Acessórios para Motos.Fazer Revisão Geral,Consertar ou manuntenção na moto."
+        description="Oficina Mecânica e Loja de Peças e Acessórios para Motos.Fazer Revisão Geral,Consertar ou Manuntenção na moto em Goiânia."
       />
 
       <Banner />
